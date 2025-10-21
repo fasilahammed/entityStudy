@@ -1,0 +1,6 @@
+@entityStudy_HostAddress = http://localhost:5227
+
+GET {{entityStudy_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
